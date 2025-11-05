@@ -1,0 +1,23 @@
+node_modules
+npm-debug.log
+Dockerfile*
+.dockerignore
+.git
+.gitignore
+.next
+.env
+.env.*
+**/.env*
+**/node_modules
+**/.next
+coverage
+.vscode
+.idea
+*.swp
+*.pid
+.cache
+
+# OS junk
+.DS_Store
+Thumbs.db
+
